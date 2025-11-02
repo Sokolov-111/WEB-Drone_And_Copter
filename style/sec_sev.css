@@ -1,0 +1,156 @@
+.sec_sev {
+    width: 100%;
+    height: 88vh;
+    background-color: #1a2023;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.drone_imgs {
+    width: 50%;
+}
+
+.drone_imgs img {
+    width: 90%;
+}
+
+.drone_imgs img:hover {
+    transition: .5s;
+    transform: scale(105%);
+}
+
+.drone_content {
+    width: 30%;
+}
+
+.drone_content h1 {
+    color: #fff;
+    font-size: 50px;
+    margin-bottom: 5%;
+}
+
+.drone_content p {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 20px;
+    font-weight: 300;
+    border-left: 3px solid rgb(240, 198, 0);
+    padding-left: 5%;
+    line-height: 30px;
+    margin-bottom: 5%;
+}
+
+.drone_content button {
+    color: #fff;
+}
+
+.drone_price {
+    display: flex;
+}
+
+.drone_price h2 {
+    color: #fff;
+    font-size: 30px;
+    margin-right: 10px;
+    margin-bottom: 10%;
+}
+
+.drone_price h2:nth-child(1) {
+    border-bottom: 2px solid #fff;
+    font-weight: 400;
+}
+
+.drone_dots {
+    position: absolute;
+    left: 5%;
+    /* display: flex; */
+    width: 15px;
+}
+
+.dr_dot {
+    border-radius: 50%;
+    width: 15px;
+    height: 15px;
+    /* font-size: 100px; */
+    background-color: #fff;
+    margin-top: 20px;
+}
+
+.dr_dot.active {
+    width: 16px;
+    height: 15px;
+    background-color: red;
+    border: 1px solid #fff;
+}
+
+
+/* .sec_sev.animation {
+    animation: slide_shop 2s forwards;
+    transform: translateX(-30%);
+} */
+
+@keyframes slide_shop {}
+
+
+/* Восьмая секция */
+
+.sec_eight {
+    margin: 5% 0;
+    display: flex;
+    justify-content: center;
+}
+
+.sec_eight img {
+    margin: auto 15px;
+    cursor: pointer;
+}
+
+.sec_eight img:hover {
+    transition: .5s;
+    transform: scale(105%);
+}
+
+
+/* 10я секция */
+
+.sec_ten {
+    box-sizing: border-box;
+    height: 60vh;
+    position: relative;
+    background-color: #1a2023;
+    margin-bottom: 10%;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.ten_logo img {
+    width: 20%;
+    margin-left: 10%;
+}
+
+.ten_shop {
+    margin: 0 auto;
+    border: 2px #fff solid;
+    width: 30%;
+    height: 35vh;
+    display: flex;
+    justify-content: center;
+}
+
+
+/* .ten_contain { */
+
+
+/* margin: 0 auto; */
+
+
+/* margin-left: 10%; */
+
+
+/* } */
+
+.ten_imgs img {
+    width: 30px;
+}

@@ -1,0 +1,70 @@
+.sec_three {
+    height: 120vh;
+    background-image: url(../img/sec_three/back1.jfif);
+    display: flex;
+    position: relative;
+    margin-bottom: 10%;
+}
+
+.sec_three_content {
+    width: 50%;
+    background-color: rgba(0, 0, 0, 0.5);
+    height: 100%;
+    padding-left: 5%;
+}
+
+.sec_three_content h1 {
+    font-size: 50px;
+    color: white;
+    padding-top: 50%;
+}
+
+.sec_three_content p {
+    font-family: 'Open Sans Condensed', sans-serif;
+    font-size: 50px;
+    color: white;
+}
+
+.st_team {
+    width: 80%;
+}
+
+.st_team h5 {
+    color: rgb(165, 171, 173);
+}
+
+.drone_div {
+    background-color: #fff;
+    width: 50%;
+    position: absolute;
+    height: 75%;
+    border: 1px solid #000;
+    margin-left: 40%;
+    margin-top: -35%;
+}
+
+.dr_div_content {
+    width: 60%;
+    margin: 10% auto;
+    display: flex;
+    /* align-items: center; */
+}
+
+.dr_div_content i {
+    color: rgb(240, 198, 0);
+    font-size: 45px;
+    margin-right: 10%;
+    margin-top: 5%;
+}
+
+.dr_div_content h2 {
+    color: #000;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.dr_div_content p {
+    font-size: 16px;
+    color: rgb(165, 171, 173);
+}

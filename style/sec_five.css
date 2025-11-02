@@ -1,0 +1,70 @@
+.section_five {
+    height: 180vh;
+    position: relative;
+    margin: 0 10%;
+}
+
+.section_five h1,
+.section_five h2 {
+    display: flex;
+    justify-content: center;
+}
+
+.section_five h1 {
+    font-size: 40px;
+}
+
+.section_five h2 {
+    font-size: 45px;
+    font-weight: 100;
+    margin-bottom: 5%;
+}
+
+.s_five_content img {
+    width: 50%;
+    border-radius: 50%;
+}
+
+.s_five_content {
+    display: flex;
+    width: 100%;
+}
+
+.one {
+    right: 10%;
+}
+
+.how_i_w {
+    width: 50%;
+    margin: auto 0;
+}
+
+.how_i_w p {
+    margin: 30px 0;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.how_i_w h3 {
+    color: gray;
+    font-size: 15px;
+    font-weight: 100;
+    padding-left: 10px;
+    border-left: 2px solid rgb(240, 198, 0);
+}
+
+.how_i_w:nth-child(2) {
+    margin-left: 5%;
+}
+
+.how_i_w:nth-child(1),
+.how_i_w:nth-child(3) {
+    margin-right: 5%;
+}
+
+.how_i_w h4 {
+    opacity: 0.3;
+    font-size: 80px;
+    color: #616d70;
+    position: absolute;
+}

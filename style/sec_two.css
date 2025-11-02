@@ -1,0 +1,55 @@
+.sec_two {
+    height: 190vh;
+    width: 100%;
+}
+
+.sec_two_style {
+    display: flex;
+}
+
+.sec_two_style img {
+    width: 40%;
+    margin-top: 10%;
+    /* padding-right: 5%; */
+}
+
+.sec_two_content {
+    width: 40%;
+    margin-top: 15%;
+    margin-left: 10%;
+}
+
+.sec_two_content h1 {
+    font-size: 50px;
+    color: rgb(26, 32, 35);
+}
+
+.sec_two_content p {
+    font-family: 'Open Sans Condensed', sans-serif;
+    font-size: 50px;
+    color: gray;
+}
+
+.our_team {
+    border-left: 4px solid rgb(240, 198, 0);
+}
+
+.our_team h5 {
+    font-size: 15px;
+    font-weight: 400;
+    color: gray;
+    line-height: 20px;
+    margin-top: 25px;
+    padding-left: 25px;
+}
+
+.sec_two_content button {
+    padding: 10px 40px;
+    margin-top: 60px;
+}
+
+.st_img {
+    width: 30%;
+    margin-left: 10%;
+    height: 550px;
+}
